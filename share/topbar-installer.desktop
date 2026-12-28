@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Topbar Installer
+Comment=Restore the backed-up Omarchy topbar plugins
+Exec=topbar-installer %f
+Icon=topbar-installer
+Terminal=false
+Categories=Utility;
+StartupWMClass=topbar-installer
